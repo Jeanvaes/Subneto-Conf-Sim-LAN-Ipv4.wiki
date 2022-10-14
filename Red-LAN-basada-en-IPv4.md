@@ -34,9 +34,10 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 
 * **De un PC a Otro de la Misma VLAN:**
 
-![image](https://user-images.githubusercontent.com/84819474/195891527-6becf342-ae24-4a92-a187-bf18d3c3da5e.png)
-![image](https://user-images.githubusercontent.com/84819474/195894218-d5184f63-8a10-4e1b-8a36-f5b8e2bfdb03.png)
-![image](https://user-images.githubusercontent.com/84819474/195893235-983157da-1836-43b1-afed-82eb7fd2a7d8.png)
+![image](https://user-images.githubusercontent.com/84819474/195898584-58d23896-54fe-4d5c-a1f3-7af13ab03c71.png)
+![image](https://user-images.githubusercontent.com/84819474/195898769-b70d1ba0-ff46-4e6f-b062-dfebdc5aad38.png)
+![image](https://user-images.githubusercontent.com/84819474/195898854-23cb23c8-0afd-4eea-a04b-7b8729ff259d.png)
+![image](https://user-images.githubusercontent.com/84819474/195898902-5a480e4c-de58-4a94-84d5-075aad36e718.png)
 
 * **De un PC al Gateaway:**
 
