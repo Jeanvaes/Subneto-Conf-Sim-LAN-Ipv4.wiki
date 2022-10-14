@@ -4,16 +4,16 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 
 ## Procedimiento:
 
-# 1. Topología Lógica: 
-# 2. División de Redes:
-# 3. Tabla de Direccionamiento: 
-# 4. Configuración Básica: 
-# 5. Verificación Direcciones IP a interfacez NIC:
-# 6. Creación Vlan:
-# 7. Verificar Creación de Vlan:
-# 8. Configuración Comunicación interVLANs:
-# 9. Verificar Conectividad en PC de la misma VLAN:
-# 10. 
+### 1. Topología Lógica: 
+### 2. División de Redes:
+### 3. Tabla de Direccionamiento: 
+### 4. Configuración Básica: 
+### 5. Verificación Direcciones IP a interfacez NIC:
+### 6. Creación Vlan:
+### 7. Verificar Creación de Vlan:
+### 8. Configuración Comunicación interVLANs:
+### 9. Verificar Conectividad en PC de la misma VLAN:
+### 10. 
 
 ## Análisis:
 
