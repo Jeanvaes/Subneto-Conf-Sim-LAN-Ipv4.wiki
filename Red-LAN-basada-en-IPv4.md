@@ -15,11 +15,7 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 ### 4. Configuración Básica: 
 ### 5. Verificación Direcciones IP a interfacez NIC:
 
-Para esto vamos a hacer la verificación desde el router para conocer el estado de las direcciones IP. Primero que nada debemos habilitarlo por medio de la contraseña y luego con el comando #show ip interface brief verificamos el estado de las dierecciones IP como se muestra en [1].
-
-![image](https://user-images.githubusercontent.com/84819474/195880643-f2d89022-5f44-402c-b9d6-bc34b47311b3.png)
-
-Posteriormente usamos el comando ipconfig/all para verificar el estado de cada PC como se muestra en [2], En este caso vamos a usar un PC de cada VLAN para el ejemplo:
+Para esto usamos el comando ipconfig/all para verificar el estado de cada PC como se muestra en [1], En este caso vamos a usar un PC de cada VLAN para el ejemplo:
 
 * **VLAN 55: Servicio Tecnico**
 
@@ -40,7 +36,7 @@ Posteriormente usamos el comando ipconfig/all para verificar el estado de cada P
 ### 6. Creación Vlan:
 ### 7. Verificar Creación de Vlan:
 
-Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [3] utilizaremos el comando “show vlan” para verificar el estado de las redes:
+Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
 ![image](https://user-images.githubusercontent.com/84819474/195881829-3ab1a11d-05ca-42b9-b796-469792274a2f.png)
 
@@ -48,7 +44,7 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habil
 ### 8. Configuración Comunicación interVLANs:
 ### 9. Verificar Conectividad en PC de la misma VLAN:
 
-Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP [4]. Como ejemplo utilizaremos al PC6 y PC16, ambos pertenecientes a la VLAN 35:Biblioteca.
+Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP [3]. Como ejemplo utilizaremos al PC6 y PC16, ambos pertenecientes a la VLAN 35:Biblioteca.
 
 ![image](https://user-images.githubusercontent.com/84819474/195884047-54d4f73f-beee-4728-a971-b92c0ac70a31.png)
 
@@ -92,10 +88,8 @@ A través de este laboratorio y su respectiva serie de pruebas pudimos hacer uso
 
 ## Referencias: 
 
-[1] Giret. "Uso del comando show ip interface brief". ufps.edu. http://giret.ufps.edu.co/cisco/modulos/5.0/m1/course/module11/11.3.4.4/11.3.4.4.html (Accedido: Oct. 10, 2022)
+[1] G. Sáenz. "9.2.2.2 Packet Tracer - Cómo usar el comando ipconfig". Studocu. https://www.studocu.com/pe/document/servicio-nacional-de-adiestramiento-en-trabajo-industrial/calidad-de-software/9222-packet-tracer-como-usar-el-comando-ipconfig/15715972 (Accedido: Oct. 14, 2022)
 
-[2] G. Sáenz. "9.2.2.2 Packet Tracer - Cómo usar el comando ipconfig". Studocu. https://www.studocu.com/pe/document/servicio-nacional-de-adiestramiento-en-trabajo-industrial/calidad-de-software/9222-packet-tracer-como-usar-el-comando-ipconfig/15715972 (Accedido: Oct. 14, 2022)
+[2] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Oct. 10, 2022).
 
-[3] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Oct. 10, 2022).
-
-[4] W. Odom. "Volumen 1 - Parte V, Capítulo 18.1: Comando Ping". CCNA Desde Cero. https://ccnadesdecero.com/curso/ping/#:~:text=El%20comando%20ping%20prueba%20la,ti%2C%20envía%20una%20respuesta». (Accedido: Oct. 12, 2022)
+[3] W. Odom. "Volumen 1 - Parte V, Capítulo 18.1: Comando Ping". CCNA Desde Cero. https://ccnadesdecero.com/curso/ping/#:~:text=El%20comando%20ping%20prueba%20la,ti%2C%20envía%20una%20respuesta». (Accedido: Oct. 12, 2022)
