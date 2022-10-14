@@ -1,14 +1,14 @@
-## Introducción:
+# Introducción:
 
 Por medio de este laboratorio buscamos afianzar los conceptos relacionados con redes LAN, VLAN, IPv4 y Subneteo para conseguir una solución para la división de redes. Utilizar Cisco Packet Tracer para construir la sala de redes con la configuración básica de dispositivos de red, VLAN y el protocolo Spanning Tree (STP, 802.1D). Analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace.
 
-## Procedimiento:
+# Procedimiento:
 
-### 1. Topología Lógica: 
+## 1. Topología Lógica: 
 
 ![image](https://user-images.githubusercontent.com/84819474/195899982-e0d10020-4d15-4bcc-af98-a91fe65c0a9b.png)
 
-### 2. División de Redes:
+## 2. División de Redes:
 
 Dado el espacio de direcciones IP 190.31.0.0/16, planteamos una división de redes de tal forma que cada VLAN cuente con 254 clientes.
 
@@ -29,11 +29,11 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 - 190.31.55.0 - 190.31.55.255
 - 190.31.99.0 - 190.31.99.255
 
-### 3. Tabla de Direccionamiento: 
+## 3. Tabla de Direccionamiento: 
 
 ![image](https://user-images.githubusercontent.com/84819474/195949500-c894922b-5f9d-44d7-93c9-5026ded175a3.png)
 
-### 4. Configuración Básica Switches y Router:
+## 4. Configuración Básica Switches y Router:
 
 Para empezar la configuración básica, entramos al modo privilegiado con el comando “enable” en el CLI de cada switch y del router. Para entrar al modo de configuración, usamos el comando “configure terminal”.
 
@@ -73,7 +73,7 @@ Podemos configurar el mensaje mostrado al entrar al CLI de cada dispositivo medi
 
 Finalmente, guardaremos las configuraciones mediante el comando ‘copy running-config startup-config’.
 
-### 5. Verificación Direcciones IP a interfacez NIC:
+## 5. Verificación Direcciones IP a interfaces NIC:
 
 Para esto usamos el comando ipconfig/all para verificar el estado de cada PC como se muestra en [1], En este caso vamos a usar un PC de cada VLAN para el ejemplo:
 
@@ -93,8 +93,81 @@ Para esto usamos el comando ipconfig/all para verificar el estado de cada PC com
 
 ![image](https://user-images.githubusercontent.com/84819474/195947542-753bfc4e-7f10-4dac-a862-f637ca967d26.png)
 
-### 6. Creación Vlan:
-### 7. Verificar Creación de Vlan:
+## 6. Creación Vlan:
+
+Para configurar las VLANs podemos seguir los siguientes pasos desde el CLI de cada switch.
+
+Desactivar todos los puertos de los switches
+interface range fa0/1-24
+
+shutdown
+
+interface range gi0/1-2
+
+shutdown
+
+Reactivar el puerto activo en el modo de acceso
+interface fa0/6
+
+switchport mode access
+
+no shutdown
+
+interface fa0/13
+
+switchport mode access
+
+no shutdown
+
+Configurar enlaces troncales y la VLAN nativa
+interface range fa0/1-5
+
+switchport mode trunk
+
+switchport trunk native vlan 99
+
+no shutdown
+
+Crear VLANs
+vlan 10
+
+name Tesoreria
+
+vlan 15
+
+name Marketing
+
+vlan 30
+
+name Tecnologia
+
+vlan 99
+
+name VLAN0099
+
+Asignar puertos del switch a las VLANs
+interface range fa0/6-9
+
+switchport access vlan 30
+
+interface range fa0/10-12
+
+switchport access vlan 15
+
+interface range fa0/13-24
+
+switchport access vlan 10
+
+end
+
+Configurar la dirección de interfaz de administración
+interface vlan99
+
+ip address 10.1.99.2 255.255.255.0
+
+no shutdown
+
+## 7. Verificar Creación de Vlan:
 
 Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
@@ -103,15 +176,15 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habil
 ![image](https://user-images.githubusercontent.com/84819474/195950365-0a342749-a8d8-40c2-b04c-a2c8d818c684.png)
 ![image](https://user-images.githubusercontent.com/84819474/195950370-51792087-bc95-4332-b17e-80020eba3368.png)
 
-### 8. Configuración Comunicación interVLANs:
-### 9. Verificar Conectividad en PC de la misma VLAN:
+## 8. Configuración Comunicación interVLANs:
+## 9. Verificar Conectividad en PC de la misma VLAN:
 
 Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP [3]. Como ejemplo utilizaremos al PC6 y PC16, ambos pertenecientes a la VLAN 35:Biblioteca.
 
 ![image](https://user-images.githubusercontent.com/84819474/195884047-54d4f73f-beee-4728-a971-b92c0ac70a31.png)
 
-### 10. Verificar Telnet:
-### 11. Análisis Trafico en la LAN: 
+## 10. Verificar Telnet:
+## 11. Análisis Trafico en la LAN: 
 
 * **De un PC a Otro de la Misma VLAN:**
 
@@ -140,15 +213,15 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 ![image](https://user-images.githubusercontent.com/84819474/195898338-758442a5-2523-4354-b9fa-50556b7ce2ed.png)
 ![image](https://user-images.githubusercontent.com/84819474/195898389-ca9de267-4fd1-4023-bc2d-65cba617168a.png)
 
-## Análisis:
+# Análisis:
 
 A lo largo de la realización de este laboratorio presentamos cierta dificultad al momento de realizar la conexión entre racks ya que cambiaba bastante la topología que se uso en el workshop donde se hizo el cableado estructurado. No hubo ningún problema con la configuración básica sin embargo con las vlan se presentaron varios porque se había adelantado una parte del proceso para crear la vlan y luego se continuo otro día, al parecer esto afectó que al final no funcionara la comunicación entre vlan. Al inicio se creía que era una dificultad ocasionada por el cableado, pero al cambiarlo seguía presentando el mismo problema lo que nos hizo pensar que el cableado estaba bien. Al final se logro solucionar este inconveniente al realizar de nuevo la configuración de los switches y router desde cero para que todo funcionara de manera correcta. 
 
-## Conclusión:
+# Conclusión:
 
 A través de este laboratorio y su respectiva serie de pruebas pudimos hacer uso de los conocimientos adquiridos en clase a demás de fortalecer nuestros conceptos respecto a los temas relacionados con redes LAN, VLAN, IPv4 y Subneteo. A pesar de los problemas solucionados logramos realizar un trabajo satisfactorio en el que se presento una división de red optima y las respectivas comunicaciones realizadas por todos los dispositivos.
 
-## Referencias: 
+# Referencias: 
 
 [1] G. Sáenz. "9.2.2.2 Packet Tracer - Cómo usar el comando ipconfig". Studocu. https://www.studocu.com/pe/document/servicio-nacional-de-adiestramiento-en-trabajo-industrial/calidad-de-software/9222-packet-tracer-como-usar-el-comando-ipconfig/15715972 (Accedido: Oct. 14, 2022)
 
