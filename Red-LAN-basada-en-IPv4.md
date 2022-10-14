@@ -9,6 +9,26 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 ![image](https://user-images.githubusercontent.com/84819474/195899982-e0d10020-4d15-4bcc-af98-a91fe65c0a9b.png)
 
 ### 2. División de Redes:
+
+Dado el espacio de direcciones IP 190.31.0.0/16, planteamos una división de redes de tal forma que cada VLAN cuente con 254 clientes.
+
+- El espacio de red nos indica que 16 bits son usados para la porción de red, lo que significa que la máscara de subred original es 255.255.0.0.
+- Primero pasamos el número de hosts (254) a binario, teniendo 11111110, al ser 8 bits los necesarios para representar el número 254 tenemos que reservar 8 bits para el host
+- Para crear la nueva máscara de subred representamos los últimos 8 bits con ceros ya que es la porción del host de la dirección IP, y los 8 bits anteriores a estos los reemplazamos por unos, siendo esta la porción de las VLANs. Teniendo así como máscara de subred 255.255.255.0.
+- Podemos calcular la cantidad de subredes disponibles con este espacio de red usando la operación 2^8 = 256; para el caso de los hosts, mediante la operación 2^8-2 podemos ver que cada VLAN puede tener hasta 254 hosts.
+
+Para dividir las redes nos basamos en la siguiente tabla
+
+![image](https://user-images.githubusercontent.com/99001433/195951863-96608e0b-617e-4d1a-b350-6611b1f22323.png)
+
+Teniendo así los siguientes espacios para las VLANs a utilizar:
+
+- 190.31.20.0 - 190.31.20.255
+- 190.31.35.0 - 190.31.35.255
+- 190.31.40.0 - 190.31.40.255
+- 190.31.55.0 - 190.31.55.255
+- 190.31.99.0 - 190.31.99.255
+
 ### 3. Tabla de Direccionamiento: 
 
 ![image](https://user-images.githubusercontent.com/84819474/195949500-c894922b-5f9d-44d7-93c9-5026ded175a3.png)
