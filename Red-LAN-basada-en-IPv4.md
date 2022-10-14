@@ -21,8 +21,10 @@ Para esto vamos a hacer la verificación desde el router para conocer el estado 
 
 Posteriormente usamos el comando ipconfig/all para verificar el estado de cada PC como se muestra en [2], En este caso vamos a usar un PC de cada VLAN para el ejemplo:
 
-*** VLAN 55: Servicio Tecnico**
-*** VLAN 40: Personal Docente**
+* ** VLAN 55: Servicio Tecnico**
+* ** VLAN 40: Cuerpo Docente \ Personal**
+* **VLAN 20: Estudiantes**
+* **VLAN 35: Biblioteca**
 
 ### 6. Creación Vlan:
 ### 7. Verificar Creación de Vlan:
