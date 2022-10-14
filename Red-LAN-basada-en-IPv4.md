@@ -25,12 +25,14 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habil
 ### 8. Configuración Comunicación interVLANs:
 ### 9. Verificar Conectividad en PC de la misma VLAN:
 
-Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP [3]. Como ejemplo utilizaremos al PC3 y PC6, ambos pertenecientes a la VLAN 35:Biblioteca.
+Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP [3]. Como ejemplo utilizaremos al PC6 y PC16, ambos pertenecientes a la VLAN 35:Biblioteca.
 
-
+![image](https://user-images.githubusercontent.com/84819474/195884047-54d4f73f-beee-4728-a971-b92c0ac70a31.png)
 
 ### 10. Verificar Telnet:
 ### 11. Análisis Trafico en la LAN: 
+
+
 
 ## Análisis:
 
