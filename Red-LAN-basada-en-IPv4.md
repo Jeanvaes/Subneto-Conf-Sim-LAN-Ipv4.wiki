@@ -5,8 +5,13 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 ## Procedimiento:
 
 ### 1. Topología Lógica: 
+
+![image](https://user-images.githubusercontent.com/84819474/195899982-e0d10020-4d15-4bcc-af98-a91fe65c0a9b.png)
+
 ### 2. División de Redes:
 ### 3. Tabla de Direccionamiento: 
+
+
 ### 4. Configuración Básica: 
 ### 5. Verificación Direcciones IP a interfacez NIC:
 
