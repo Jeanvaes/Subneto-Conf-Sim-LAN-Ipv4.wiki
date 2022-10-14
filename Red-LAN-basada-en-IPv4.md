@@ -38,8 +38,7 @@ Para esto usamos el comando ipconfig/all para verificar el estado de cada PC com
 
 Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
-![image](https://user-images.githubusercontent.com/84819474/195881829-3ab1a11d-05ca-42b9-b796-469792274a2f.png)
-
+![image](https://user-images.githubusercontent.com/84819474/195947646-12f6275a-dbeb-4fdf-bf8a-4425d0f684d8.png)
 
 ### 8. Configuración Comunicación interVLANs:
 ### 9. Verificar Conectividad en PC de la misma VLAN:
