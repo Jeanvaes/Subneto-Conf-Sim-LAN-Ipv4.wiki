@@ -11,6 +11,7 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 ### 2. División de Redes:
 ### 3. Tabla de Direccionamiento: 
 
+![image](https://user-images.githubusercontent.com/84819474/195949500-c894922b-5f9d-44d7-93c9-5026ded175a3.png)
 
 ### 4. Configuración Básica: 
 ### 5. Verificación Direcciones IP a interfacez NIC:
