@@ -12,9 +12,12 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 Para esto vamos a hacer la verificación desde el router para conocer el estado de las direcciones IP. Primero que nada debemos habilitarlo por medio de la contraseña y luego con el comando #show ip interface brief verificamos el estado de las configuraciones realizadas como se muestra en [1].
 ![image](https://user-images.githubusercontent.com/84819474/195880643-f2d89022-5f44-402c-b9d6-bc34b47311b3.png)
 
-Posteriormente haremos uso de la guía [2] y con el comando #show ip interface brief para confirmar los puertos que están activados:
 ### 6. Creación Vlan:
 ### 7. Verificar Creación de Vlan:
+Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
+![image](https://user-images.githubusercontent.com/84819474/195881829-3ab1a11d-05ca-42b9-b796-469792274a2f.png)
+
+
 ### 8. Configuración Comunicación interVLANs:
 ### 9. Verificar Conectividad en PC de la misma VLAN:
 ### 10. Verificar Telnet:
@@ -30,3 +33,4 @@ Posteriormente haremos uso de la guía [2] y con el comando #show ip interface b
 
 ## Referencias: 
 [1] Giret. "Uso del comando show ip interface brief". ufps.edu. http://giret.ufps.edu.co/cisco/modulos/5.0/m1/course/module11/11.3.4.4/11.3.4.4.html (Accedido: Oct. 10, 2022)
+[2] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
