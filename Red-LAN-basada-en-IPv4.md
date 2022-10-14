@@ -22,15 +22,19 @@ Para esto vamos a hacer la verificación desde el router para conocer el estado 
 Posteriormente usamos el comando ipconfig/all para verificar el estado de cada PC como se muestra en [2], En este caso vamos a usar un PC de cada VLAN para el ejemplo:
 
 * **VLAN 55: Servicio Tecnico**
+
 ![image](https://user-images.githubusercontent.com/84819474/195901948-efbe8c41-062d-49c6-8e86-2707a40c6eeb.png)
 
 * **VLAN 40: Cuerpo Docente \ Personal**
+
 ![image](https://user-images.githubusercontent.com/84819474/195902045-535548dc-d2f0-4dcd-bc49-f31f6ef87296.png)
 
 * **VLAN 20: Estudiantes**
+
 ![image](https://user-images.githubusercontent.com/84819474/195902135-ece9bd63-59ff-48f5-af93-84e8553d8219.png)
 
 * **VLAN 35: Biblioteca**
+
 ![image](https://user-images.githubusercontent.com/84819474/195902220-ce4dd4c1-23db-4eeb-a1d2-6e467b7363dd.png)
 
 ### 6. Creación Vlan:
@@ -80,7 +84,7 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 
 ## Análisis:
 
-
+A lo largo de la realización de este laboratorio presentamos cierta dificultad al momento de realizar la conexión entre racks ya que cambiaba bastante la topología que se uso en el workshop donde se hizo el cableado estructurado. No hubo ningún problema con la configuración básica sin embargo con las vlan se presentaron varios porque se había adelantado una parte del proceso para crear la vlan y luego se continuo otro día, al parecer esto afectó que al final no funcionara la comunicación entre vlan. Al inicio se creía que era una dificultad ocasionada por el cableado, pero al cambiarlo seguía presentando el mismo problema lo que nos hizo pensar que el cableado estaba bien. Al final se logro solucionar este inconveniente al realizar de nuevo la configuración de los switches y router desde cero para que todo funcionara de manera correcta. 
 
 ## Conclusión:
 
