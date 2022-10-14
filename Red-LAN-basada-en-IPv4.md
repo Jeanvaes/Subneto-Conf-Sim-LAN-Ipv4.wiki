@@ -21,10 +21,17 @@ Para esto vamos a hacer la verificación desde el router para conocer el estado 
 
 Posteriormente usamos el comando ipconfig/all para verificar el estado de cada PC como se muestra en [2], En este caso vamos a usar un PC de cada VLAN para el ejemplo:
 
-* ** VLAN 55: Servicio Tecnico**
-* ** VLAN 40: Cuerpo Docente \ Personal**
+* **VLAN 55: Servicio Tecnico**
+![image](https://user-images.githubusercontent.com/84819474/195901948-efbe8c41-062d-49c6-8e86-2707a40c6eeb.png)
+
+* **VLAN 40: Cuerpo Docente \ Personal**
+![image](https://user-images.githubusercontent.com/84819474/195902045-535548dc-d2f0-4dcd-bc49-f31f6ef87296.png)
+
 * **VLAN 20: Estudiantes**
+![image](https://user-images.githubusercontent.com/84819474/195902135-ece9bd63-59ff-48f5-af93-84e8553d8219.png)
+
 * **VLAN 35: Biblioteca**
+![image](https://user-images.githubusercontent.com/84819474/195902220-ce4dd4c1-23db-4eeb-a1d2-6e467b7363dd.png)
 
 ### 6. Creación Vlan:
 ### 7. Verificar Creación de Vlan:
@@ -82,6 +89,8 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 ## Referencias: 
 
 [1] Giret. "Uso del comando show ip interface brief". ufps.edu. http://giret.ufps.edu.co/cisco/modulos/5.0/m1/course/module11/11.3.4.4/11.3.4.4.html (Accedido: Oct. 10, 2022)
+
+[2] G. Sáenz. "9.2.2.2 Packet Tracer - Cómo usar el comando ipconfig". Studocu. https://www.studocu.com/pe/document/servicio-nacional-de-adiestramiento-en-trabajo-industrial/calidad-de-software/9222-packet-tracer-como-usar-el-comando-ipconfig/15715972 (Accedido: Oct. 14, 2022)
 
 [3] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Oct. 10, 2022).
 
