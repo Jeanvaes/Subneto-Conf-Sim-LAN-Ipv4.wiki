@@ -19,19 +19,19 @@ Para esto usamos el comando ipconfig/all para verificar el estado de cada PC com
 
 * **VLAN 55: Servicio Tecnico**
 
-![image](https://user-images.githubusercontent.com/84819474/195901948-efbe8c41-062d-49c6-8e86-2707a40c6eeb.png)
+![image](https://user-images.githubusercontent.com/84819474/195947473-6df2f2aa-8f9d-453d-a620-3038252b21d3.png)
 
 * **VLAN 40: Cuerpo Docente \ Personal**
 
-![image](https://user-images.githubusercontent.com/84819474/195902045-535548dc-d2f0-4dcd-bc49-f31f6ef87296.png)
+![image](https://user-images.githubusercontent.com/84819474/195947502-0096d041-7c8a-467a-910b-7ce7feabacf2.png)
 
 * **VLAN 20: Estudiantes**
 
-![image](https://user-images.githubusercontent.com/84819474/195902135-ece9bd63-59ff-48f5-af93-84e8553d8219.png)
+![image](https://user-images.githubusercontent.com/84819474/195947522-b917fe59-b9de-408a-8016-27cad4e229b2.png)
 
 * **VLAN 35: Biblioteca**
 
-![image](https://user-images.githubusercontent.com/84819474/195902220-ce4dd4c1-23db-4eeb-a1d2-6e467b7363dd.png)
+![image](https://user-images.githubusercontent.com/84819474/195947542-753bfc4e-7f10-4dac-a862-f637ca967d26.png)
 
 ### 6. Creación Vlan:
 ### 7. Verificar Creación de Vlan:
