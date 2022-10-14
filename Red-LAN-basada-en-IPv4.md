@@ -47,9 +47,10 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 
 * **De un PC a Otro en Distinta VLAN:**
 
-![image](https://user-images.githubusercontent.com/84819474/195894515-96f243d4-c73c-4b15-9aee-a2073ced082b.png)
-![image](https://user-images.githubusercontent.com/84819474/195894691-7ed92405-629b-4198-8b58-87fdbbbdd37e.png)
-![image](https://user-images.githubusercontent.com/84819474/195896308-64a901b0-3430-48a0-ae1c-b11222a68465.png)
+![image](https://user-images.githubusercontent.com/84819474/195897920-3c575126-fa65-46bf-b2e9-1dc040d117f7.png)
+![image](https://user-images.githubusercontent.com/84819474/195898075-45f2a258-ea9f-4396-a9ab-bc543d74353e.png)
+![image](https://user-images.githubusercontent.com/84819474/195898338-758442a5-2523-4354-b9fa-50556b7ce2ed.png)
+![image](https://user-images.githubusercontent.com/84819474/195898389-ca9de267-4fd1-4023-bc2d-65cba617168a.png)
 
 ## Análisis:
 
