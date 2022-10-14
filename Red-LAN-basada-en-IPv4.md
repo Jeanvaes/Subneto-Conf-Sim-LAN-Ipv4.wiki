@@ -88,7 +88,7 @@ A lo largo de la realización de este laboratorio presentamos cierta dificultad 
 
 ## Conclusión:
 
-
+A través de este laboratorio y su respectiva serie de pruebas pudimos hacer uso de los conocimientos adquiridos en clase a demás de fortalecer nuestros conceptos respecto a los temas relacionados con redes LAN, VLAN, IPv4 y Subneteo. A pesar de los problemas solucionados logramos realizar un trabajo satisfactorio en el que se presento una división de red optima y las respectivas comunicaciones realizadas por todos los dispositivos.
 
 ## Referencias: 
 
