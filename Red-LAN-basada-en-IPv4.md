@@ -13,7 +13,8 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 ### 7. Verificar Creación de Vlan:
 ### 8. Configuración Comunicación interVLANs:
 ### 9. Verificar Conectividad en PC de la misma VLAN:
-### 10. 
+### 10. Verificar Telnet:
+### 11. Análisis Trafico en la LAN: 
 
 ## Análisis:
 
