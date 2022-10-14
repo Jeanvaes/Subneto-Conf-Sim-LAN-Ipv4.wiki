@@ -31,13 +31,23 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 
 ### 10. Verificar Telnet:
 ### 11. Análisis Trafico en la LAN: 
+
 * **De un PC a Otro de la Misma VLAN:**
+
 ![image](https://user-images.githubusercontent.com/84819474/195891527-6becf342-ae24-4a92-a187-bf18d3c3da5e.png)
+![image](https://user-images.githubusercontent.com/84819474/195894218-d5184f63-8a10-4e1b-8a36-f5b8e2bfdb03.png)
+![image](https://user-images.githubusercontent.com/84819474/195893235-983157da-1836-43b1-afed-82eb7fd2a7d8.png)
 
 * **De un PC al Gateaway:**
 
 
+
 * **De un PC a Otro en Distinta VLAN:**
+![image](https://user-images.githubusercontent.com/84819474/195894515-96f243d4-c73c-4b15-9aee-a2073ced082b.png)
+![image](https://user-images.githubusercontent.com/84819474/195894691-7ed92405-629b-4198-8b58-87fdbbbdd37e.png)
+![image](https://user-images.githubusercontent.com/84819474/195895459-c1d58cd3-59a7-48b3-8bfb-291db26c30a1.png)
+
+
 
 ## Análisis:
 
