@@ -184,6 +184,10 @@ El router se debe configurar en la interface FastInternet0/1. Se deben crear y c
 * interface fastethernet 0/1 55
 * encapsulation dot1q 55
 * ip address 192.31.55.1 255.255.255.0
+#### Para la VLAN 99
+* interface fastethernet 0/1 99
+* encapsulation dot1q 99
+* ip address 192.31.99.1 255.255.255.0
 
 ## 9. Verificar Conectividad en PC de la misma VLAN:
 
