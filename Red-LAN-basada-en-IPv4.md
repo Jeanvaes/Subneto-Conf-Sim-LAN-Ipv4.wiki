@@ -112,7 +112,7 @@ Para configurar las VLANs podemos seguir los siguientes pasos desde el CLI de ca
 * no shutdown
 
 ### Configurar enlaces troncales y la VLAN nativa
-* interface range fa0/1-5
+* interface range fa0/2-6
 * switchport mode trunk
 * switchport trunk native vlan 99
 * no shutdown
@@ -123,24 +123,26 @@ Para configurar las VLANs podemos seguir los siguientes pasos desde el CLI de ca
 * vlan 20
 * name Estudiantes
 * vlan 40
-* name Cuerpo docente/personal
+* name CuerpoDocente/Personal
 * vlan 55
-* name Servicio técnico
+* name ServicioTecnico
 * vlan 99
-* name VLAN0099
+* name EnlacesTroncales
 
 ### Asignar puertos del switch a las VLANs
-* interface range fa0/6-9
-* switchport access vlan 30
-* interface range fa0/10-12
-* switchport access vlan 15
-* interface range fa0/13-24
-* switchport access vlan 10
+* interface range fa0/7-10
+* switchport access vlan 35
+* interface range fa0/11-15
+* switchport access vlan 20
+* interface range fa0/16-20
+* switchport access vlan 40
+* interface range fa0/21-24
+* switchport access vlan 55
 * end
 
 ### Configurar la dirección de interfaz de administración
 * interface vlan99
-* ip address 10.1.99.2 255.255.255.0
+* ip address 192.31.99.1 255.255.255.0
 * no shutdown
 
 ## 7. Verificar Creación de Vlan:
