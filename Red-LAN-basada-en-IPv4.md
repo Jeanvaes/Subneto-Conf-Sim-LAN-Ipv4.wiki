@@ -97,75 +97,51 @@ Para esto usamos el comando ipconfig/all para verificar el estado de cada PC com
 
 Para configurar las VLANs podemos seguir los siguientes pasos desde el CLI de cada switch.
 
-Desactivar todos los puertos de los switches
-interface range fa0/1-24
+### Desactivar todos los puertos de los switches
+* interface range fa0/1-24
+* shutdown
+* interface range gi0/1-2
+* shutdown
 
-shutdown
+### Reactivar el puerto activo en el modo de acceso
+* interface fa0/6
+* switchport mode access
+* no shutdown
+* interface fa0/13
+* switchport mode access
+* no shutdown
 
-interface range gi0/1-2
+### Configurar enlaces troncales y la VLAN nativa
+* interface range fa0/1-5
+* switchport mode trunk
+* switchport trunk native vlan 99
+* no shutdown
 
-shutdown
+### Crear VLANs
+* vlan 35
+* name Biblioteca
+* vlan 20
+* name Estudiantes
+* vlan 40
+* name Cuerpo docente/personal
+* vlan 55
+* name Servicio técnico
+* vlan 99
+* name VLAN0099
 
-Reactivar el puerto activo en el modo de acceso
-interface fa0/6
+### Asignar puertos del switch a las VLANs
+* interface range fa0/6-9
+* switchport access vlan 30
+* interface range fa0/10-12
+* switchport access vlan 15
+* interface range fa0/13-24
+* switchport access vlan 10
+* end
 
-switchport mode access
-
-no shutdown
-
-interface fa0/13
-
-switchport mode access
-
-no shutdown
-
-Configurar enlaces troncales y la VLAN nativa
-interface range fa0/1-5
-
-switchport mode trunk
-
-switchport trunk native vlan 99
-
-no shutdown
-
-Crear VLANs
-vlan 10
-
-name Tesoreria
-
-vlan 15
-
-name Marketing
-
-vlan 30
-
-name Tecnologia
-
-vlan 99
-
-name VLAN0099
-
-Asignar puertos del switch a las VLANs
-interface range fa0/6-9
-
-switchport access vlan 30
-
-interface range fa0/10-12
-
-switchport access vlan 15
-
-interface range fa0/13-24
-
-switchport access vlan 10
-
-end
-
-Configurar la dirección de interfaz de administración
-interface vlan99
-
-ip address 10.1.99.2 255.255.255.0
-
-no shutdown
+### Configurar la dirección de interfaz de administración
+* interface vlan99
+* ip address 10.1.99.2 255.255.255.0
+* no shutdown
 
 ## 7. Verificar Creación de Vlan:
 
