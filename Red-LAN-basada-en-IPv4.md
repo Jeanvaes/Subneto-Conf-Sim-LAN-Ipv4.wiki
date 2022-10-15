@@ -12,7 +12,7 @@ Por medio de este laboratorio buscamos afianzar los conceptos relacionados con r
 
 ## 2. División de Redes:
 
-Dado el espacio de direcciones IP 190.31.0.0/16, planteamos una división de redes de tal forma que cada VLAN cuente con 254 clientes.
+Dado el espacio de direcciones IP 192.31.0.0/16, planteamos una división de redes de tal forma que cada VLAN cuente con 254 clientes.
 
 - El espacio de red nos indica que 16 bits son usados para la porción de red, lo que significa que la máscara de subred original es 255.255.0.0.
 - Primero pasamos el número de hosts (254) a binario, teniendo 11111110, al ser 8 bits los necesarios para representar el número 254 tenemos que reservar 8 bits para el host
