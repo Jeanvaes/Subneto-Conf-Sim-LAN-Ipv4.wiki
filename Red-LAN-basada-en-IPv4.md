@@ -1,4 +1,4 @@
-### **Para este laboratorio realizamos las direcciones con 192.x.x.x al hacer la subnet y fue cuando estábamos haciendo la revisión final que nos dimos cuenta de que debían empezar por 190.x.x.x**
+### **Para este laboratorio utilizamos las direcciones 192.x.x.x al hacer la subneteo y fue cuando estábamos haciendo la revisión final que nos dimos cuenta de que debían empezar por 190.x.x.x sin embargo esto no afecta en desarrollo del mismo**
 
 # Introducción:
 
