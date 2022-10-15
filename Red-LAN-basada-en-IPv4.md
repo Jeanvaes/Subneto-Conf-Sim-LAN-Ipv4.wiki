@@ -104,10 +104,16 @@ Para configurar las VLANs podemos seguir los siguientes pasos desde el CLI de ca
 * shutdown
 
 ### Reactivar el puerto activo en el modo de acceso
-* interface fa0/6
+* interface fa0/7
 * switchport mode access
 * no shutdown
-* interface fa0/13
+* interface fa0/11
+* switchport mode access
+* no shutdown
+* interface fa0/16
+* switchport mode access
+* no shutdown
+* interface fa0/21
 * switchport mode access
 * no shutdown
 
