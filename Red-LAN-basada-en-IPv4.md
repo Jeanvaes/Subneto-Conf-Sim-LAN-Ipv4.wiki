@@ -31,7 +31,7 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 
 ## 3. Tabla de Direccionamiento: 
 
-![image](https://user-images.githubusercontent.com/84819474/195949500-c894922b-5f9d-44d7-93c9-5026ded175a3.png)
+![image](https://user-images.githubusercontent.com/84819474/195964050-c7933068-66af-4a48-80c3-35a4f3d88528.png)
 
 ## 4. Configuración Básica Switches y Router:
 
