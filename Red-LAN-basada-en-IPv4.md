@@ -161,6 +161,28 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habil
 ![image](https://user-images.githubusercontent.com/84819474/195950370-51792087-bc95-4332-b17e-80020eba3368.png)
 
 ## 8. Configuración Comunicación interVLANs:
+
+El router se debe configurar en la interface FastInternet0/1. Se deben crear y configurar 5 subinterfaces (99, 35, 20, 40 y 55). Se debe configurar usando el protocolo de encapsulamiento dot1q. El procedimiento realizado en el CLI del Router es el siguiente:
+
+* interface fastethernet 0/1
+* no shutdown
+#### Para la VLAN 35
+* interface fastethernet 0/1 35
+* encapsulation dot1q 35
+* ip address 192.31.35.1 255.255.255.0
+#### Para la VLAN 20
+* interface fastethernet 0/1 20
+* encapsulation dot1q 20
+* ip address 192.31.20.1 255.255.255.0
+#### Para la VLAN 40
+* interface fastethernet 0/1 40
+* encapsulation dot1q 40
+* ip address 192.31.40.1 255.255.255.0
+#### Para la VLAN 55
+* interface fastethernet 0/1 55
+* encapsulation dot1q 55
+* ip address 192.31.55.1 255.255.255.0
+
 ## 9. Verificar Conectividad en PC de la misma VLAN:
 
 Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP [3]. Como ejemplo utilizaremos al PC6 y PC16, ambos pertenecientes a la VLAN 35:Biblioteca.
