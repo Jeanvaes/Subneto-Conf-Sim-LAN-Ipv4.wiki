@@ -1,3 +1,5 @@
+# **Para este laboratorio iniciamos las direcciones con 192.x.x.x al hacer la subnet y fue cuando estábamos haciendo la revisión final que nos dimos cuenta de que debian empezar por 190.x.x.x **
+
 # Introducción:
 
 Por medio de este laboratorio buscamos afianzar los conceptos relacionados con redes LAN, VLAN, IPv4 y Subneteo para conseguir una solución para la división de redes. Utilizar Cisco Packet Tracer para construir la sala de redes con la configuración básica de dispositivos de red, VLAN y el protocolo Spanning Tree (STP, 802.1D). Analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace.
