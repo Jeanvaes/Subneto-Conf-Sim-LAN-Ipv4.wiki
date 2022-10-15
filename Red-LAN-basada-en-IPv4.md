@@ -25,11 +25,11 @@ Para dividir las redes nos basamos en la siguiente tabla de asignaciones de VLAN
 
 Teniendo así los siguientes espacios para las VLANs a utilizar:
 
-- 190.31.20.0 - 190.31.20.255
-- 190.31.35.0 - 190.31.35.255
-- 190.31.40.0 - 190.31.40.255
-- 190.31.55.0 - 190.31.55.255
-- 190.31.99.0 - 190.31.99.255
+- 192.31.20.0 - 192.31.20.255
+- 192.31.35.0 - 192.31.35.255
+- 192.31.40.0 - 192.31.40.255
+- 192.31.55.0 - 192.31.55.255
+- 192.31.99.0 - 192.31.99.255
 
 ## 3. Tabla de Direccionamiento: 
 
