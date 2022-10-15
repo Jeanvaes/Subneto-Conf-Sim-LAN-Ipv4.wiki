@@ -184,6 +184,29 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 ![image](https://user-images.githubusercontent.com/84819474/195884047-54d4f73f-beee-4728-a971-b92c0ac70a31.png)
 
 ## 10. Verificar Telnet:
+
+Para este paso necesitamos entrar al command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia, dependiendo si es un Switch o un Router.
+
+### Switch 1
+
+![image](https://user-images.githubusercontent.com/99001433/195961047-6d29f03c-ec62-4dee-a1d3-b8f2b7f7115d.png)
+
+### Switch 2
+
+![image](https://user-images.githubusercontent.com/99001433/195961108-fb7ffc18-d4aa-48b3-a5bc-97af54c2b757.png)
+
+### Switch 3
+
+![image](https://user-images.githubusercontent.com/99001433/195961148-c0bab470-2da8-4532-83fe-7bacfa0a0f41.png)
+
+### Switch 4
+
+![image](https://user-images.githubusercontent.com/99001433/195961172-930c34fb-463a-45f6-9566-96f9fceca123.png)
+
+### Router
+
+![image](https://user-images.githubusercontent.com/99001433/195961208-c5b50a9e-5212-4fde-9d15-1428e11c5b29.png)
+
 ## 11. Análisis Trafico en la LAN: 
 
 * **De un PC a Otro de la Misma VLAN:**
