@@ -17,7 +17,7 @@ Dado el espacio de direcciones IP 190.31.0.0/16, planteamos una división de red
 - Para crear la nueva máscara de subred representamos los últimos 8 bits con ceros ya que es la porción del host de la dirección IP, y los 8 bits anteriores a estos los reemplazamos por unos, siendo esta la porción de las VLANs. Teniendo así como máscara de subred 255.255.255.0.
 - Podemos calcular la cantidad de subredes disponibles con este espacio de red usando la operación 2^8 = 256; para el caso de los hosts, mediante la operación 2^8-2 podemos ver que cada VLAN puede tener hasta 254 hosts.
 
-Para dividir las redes nos basamos en la siguiente tabla
+Para dividir las redes nos basamos en la siguiente tabla de asignaciones de VLANs:
 
 ![image](https://user-images.githubusercontent.com/99001433/195951863-96608e0b-617e-4d1a-b350-6611b1f22323.png)
 
@@ -39,27 +39,27 @@ Para empezar la configuración básica, entramos al modo privilegiado con el com
 
 #### Hostname
 
-Utilizamos el comando ‘hostname [name]’, donde [name] lo reemplazamos por el hostname que le queremos dar al switch o router. Siendo en este caso: S1, S2 y S3 para los switches y R1 para el router.
+Utilizamos el comando ‘hostname [name]’, donde [name] lo reemplazamos por el hostname que le queremos dar al switch o router. Siendo en este caso: S1, S2, S3 y S4 para los switches y R1 para el router.
 
 #### Console password
 
-Para configurar la contraseña de consola, usamos los comandos ‘line console 0’ para entrar a la configuración de línea de consola y ‘password [password]’, donde en este caso [password] lo reemplazamos por ‘cisco123’ para agregar la contraseña de la consola. Finalmente usamos el comano ‘login’ para requerir el inicio de sesión.
+Para configurar la contraseña de consola, usamos los comandos ‘line console 0’ para entrar a la configuración de línea de consola y ‘password [password]’, donde en este caso [password] lo reemplazamos por ‘cisco’ para agregar la contraseña de la consola. Finalmente usamos el comando ‘login’ para requerir el inicio de sesión.
 
 #### Telnet password
 
-Usamos los comandos ‘line vty 0 15’ para entrar al modo de configuración del vty, ‘password [contraseña]’, donde [contraseña] lo reemplazamos por la contraseña que queramos agregar al vty, (en este caso ‘cisco123’) y el comando ‘login’ para requerir el inicio de sesión.
+Usamos los comandos ‘line vty 0 15’ para entrar al modo de configuración del vty, ‘password [contraseña]’, donde [contraseña] lo reemplazamos por la contraseña que queramos agregar al vty, (en este caso ‘cisco’) y el comando ‘login’ para requerir el inicio de sesión.
 
 #### Enable password
 
-Para configurar la contraseña de modo privilegiado, usamos el comando ‘enable secret [password]’ donde [password] lo reemplazamos por ‘cisco123’.
+Para configurar la contraseña de modo privilegiado, usamos el comando ‘enable secret [password]’ donde [password] lo reemplazamos por ‘cisco’.
 
 #### IP address
 
-Usamos el comandos ‘interface vlan [number]’ donde [number] lo reemplazamos por el número de la interfaz VLAN. Luego usamos el comando ‘ip address [address] [mask]’ donde [address] y [mask] lo reemplazamos por la dirección IP y subnet mask indicadas en la Tabla 1 de la guía respectivamente.
+Usamos el comandos ‘interface vlan [number]’ donde [number] lo reemplazamos por el número de la interfaz VLAN. Luego usamos el comando ‘ip address [address] [mask]’ donde [address] y [mask] lo reemplazamos por la dirección IP y subnet mask teniendo en cuenta la información de la tabla de asignaciones de VLANs.
 
 #### Default gateway
 
-Usamos el comando ‘ip default-gateway [address]’ donde [address] lo reemplazamos por las direcciones indicadas en la Tabla 1 de la guía.
+Usamos el comando ‘ip default-gateway [address]’ donde [address] lo reemplazamos por las default gateway deseada.
 
 #### Shutdown
 
