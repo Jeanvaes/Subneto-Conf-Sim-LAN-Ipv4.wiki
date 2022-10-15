@@ -185,7 +185,7 @@ Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos 
 
 ## 10. Verificar Telnet:
 
-Para este paso necesitamos entrar al command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia, dependiendo si es un Switch o un Router.
+Para este paso necesitamos entrar al command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia, dependiendo si es un Switch [4] o un Router [5].
 
 ### Switch 1
 
@@ -251,3 +251,7 @@ A través de este laboratorio y su respectiva serie de pruebas pudimos hacer uso
 [2] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Oct. 10, 2022).
 
 [3] W. Odom. "Volumen 1 - Parte V, Capítulo 18.1: Comando Ping". CCNA Desde Cero. https://ccnadesdecero.com/curso/ping/#:~:text=El%20comando%20ping%20prueba%20la,ti%2C%20envía%20una%20respuesta». (Accedido: Oct. 12, 2022)
+
+[4] CodeStack. Youtube. _04 - Conexión Vía Telnet a un Switch [Packet Tracer 7.0 - Español]_. (Sept. 17, 2016). Accedido: Sept. 25, 2022. [Video en línea]. Disponible en: https://www.youtube.com/watch?v=WSEXZ-CCR_U
+
+[5] CodeStack. Youtube. _11 - Conexión a un Router Vía Telnet [Packet Tracer 7.0 - Español]_. (Sept. 21, 2016). Accedido: Sept. 25, 2022. [Video en línea]. Disponible en: https://www.youtube.com/watch?v=SD3e7cLgxEg
